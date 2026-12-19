@@ -17,7 +17,7 @@
   </a>&nbsp;&nbsp;
 
   <!-- Gmail -->
-  <a href="mailto:akashrock30950@gmail.com" target="_blank" rel="noopener noreferrer">
+  <a href="mailto:akashsharma09501@gmail.com" target="_blank" rel="noopener noreferrer">
     <img src="https://cdn.simpleicons.org/gmail/EA4335"
          height="30"/>
   </a>&nbsp;&nbsp;
